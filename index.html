@@ -117,10 +117,10 @@
     <div class="header-inner">
       <p class="eyebrow">Empire Rise · Android</p>
       <h1>Privacy Policy</h1>
-      <p class="subtitle">How Empire Rise handles local game data, advertising, purchases and Premium verification.</p>
+      <p class="subtitle">How Empire Rise handles local game data, purchases and Premium verification.</p>
       <div class="meta">
         <span>Effective date: December 20, 2026</span>
-        <span>Last updated: December 20, 2026</span>
+        <span>Last updated: December 21, 2026</span>
         <span>Package: com.gamingzoon.businessempire</span>
       </div>
     </div>
@@ -152,8 +152,8 @@
     <main>
       <section id="scope">
         <h2>1. Introduction and scope</h2>
-        <p>Empire Rise is an Android game developed for the package <strong>com.gamingzoon.businessempire</strong>. This policy describes the information handled by the app, Google Mobile Ads, Google Play Billing and the Premium purchase-verification service used by the app.</p>
-        <p>Some information is handled by Google services used for advertising, Google Play purchases and Premium verification. Those services have their own privacy policies, settings and retention practices.</p>
+        <p>Empire Rise is an Android game developed for the package <strong>com.gamingzoon.businessempire</strong>. This policy describes the information handled by the app, Google Play Billing and the Premium purchase-verification service used by the app.</p>
+        <p>Some information is handled by Google services used for Google Play purchases and Premium verification. Those services have their own privacy policies, settings and retention practices.</p>
         <p>Empire Rise does not currently require a login, create a player account or use Firebase, Firestore or a game-account service.</p>
       </section>
 
@@ -175,7 +175,7 @@
 
       <section id="support">
         <h2>3. Help &amp; Support</h2>
-        <p>The Empire menuâ€™s Settings area includes a Help &amp; Support panel with these options:</p>
+        <p>The Empire menu’s Settings area includes a Help &amp; Support panel with these options:</p>
         <ul>
           <li><strong>Contact Support</strong> for general help;</li>
           <li><strong>Report a Bug</strong> to describe a problem; and</li>
@@ -187,14 +187,14 @@
 
       <section id="ads">
         <h2>4. Advertising and device information</h2>
-        <p>The app uses Google Mobile Ads to display banner and rewarded advertisements. The current app configuration uses Google’s official test ad units; advertising configuration may change in a later release.</p>
-        <p>Google Mobile Ads may process information such as an Android advertising identifier, App Set ID or similar device/app identifiers, IP address, ad interactions, app interactions and diagnostic information. This information can be used to deliver ads, measure performance, prevent fraud and diagnose SDK or ad-delivery problems. The exact information processed depends on Google’s SDK behavior, your device settings, your region and the AdMob account configuration.</p>
-        <p>The app does not intentionally attach a player name, game balance or custom user identifier to its ad requests. Premium users are designed not to receive the in-app banner and rewarded-ad functionality while Premium is active.</p>
-        <p>Google’s information is governed by Google’s own policies and disclosures:</p>
+        <div class="notice"><strong>Current build:</strong> Empire Rise does not display advertisements and does not include the Google Mobile Ads SDK. It does not make banner or rewarded-ad requests and does not intentionally access advertising identifiers, App Set ID or similar advertising signals. No advertising data is collected by the current build through an advertising SDK.</div>
+        <p>Earlier versions or test configurations of Empire Rise may have included Google Mobile Ads components or official test ad units. This policy does not claim that any information previously collected by Google or another third party has been deleted. Any historical provider records remain subject to the relevant provider’s policies, settings and retention practices.</p>
+        <p>A future version may introduce advertising or related SDKs. If that happens, the publisher should update this policy, complete the applicable consent and age-related review, and provide appropriate privacy choices before enabling those features. This policy does not claim complete legal compliance for any future advertising configuration.</p>
+        <p>For information about possible historical or future Google advertising processing, see Google’s policies and disclosures:</p>
         <ul>
           <li><a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a></li>
           <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener">Google Mobile Ads SDK data disclosure</a></li>
-          <li><a href="https://developers.google.com/admob/flutter/privacy" rel="noopener">Google User Messaging Platform guidance for Flutter</a></li>
+          <li><a href="https://developers.google.com/admob/flutter/privacy/gdpr" rel="noopener">Google consent guidance for a future advertising configuration</a></li>
         </ul>
       </section>
 
@@ -227,20 +227,19 @@
           <thead><tr><th>Information</th><th>Purpose</th><th>Recipient or location</th></tr></thead>
           <tbody>
             <tr><td>Local game progress and profile name</td><td>Save and restore gameplay on the device</td><td>Stored locally; potentially handled by Android backup or device migration if enabled on the device</td></tr>
-            <tr><td>Advertising and diagnostic signals</td><td>Deliver, measure and protect advertising</td><td>Google Mobile Ads and applicable Google advertising infrastructure</td></tr>
+            <tr><td>Advertising signals</td><td>No advertising processing in the current build</td><td>None through the current app build; earlier or future versions may differ as described in section 4</td></tr>
             <tr><td>Purchase token and purchase metadata</td><td>Verify, acknowledge and restore Premium purchases</td><td>Empire Rise verification service and Google Play</td></tr>
             <tr><td>Network address and request metadata</td><td>Network delivery, rate limiting, security and service operation</td><td>Verification service and relevant Google infrastructure</td></tr>
           </tbody>
         </table>
-        <p>We do not sell ordinary local game saves or player names. Advertising and Google Play processing may involve sharing or processing by Google under Google’s policies. The app does not currently use Firebase, analytics, crash-reporting or social-login features.</p>
+        <p>We do not sell ordinary local game saves or player names. Google Play processing may involve sharing or processing by Google under Google’s policies. The current build does not use advertising, Firebase, analytics, crash-reporting or social-login features.</p>
       </section>
 
       <section id="consent">
         <h2>8. Advertising consent and privacy choices</h2>
-        <div class="status"><strong>Current status:</strong> The app does not currently include a Google UMP consent form, in-app privacy-options screen or a complete consent-gating flow. Those features should not be considered implemented.</div>
-        <p>Where applicable law requires consent for personalized advertising, advertising identifiers or related processing, your rights and choices may be available through Android settings, Google advertising controls and Google’s consent mechanisms. Google provides guidance for consent in the European Economic Area, the United Kingdom and Switzerland.</p>
-        <p>Before production advertising is enabled, the publisher should verify the applicable regional consent requirements, implement an appropriate consent-management flow and provide a way to revisit privacy choices where required.</p>
-        <p><a href="https://developers.google.com/admob/flutter/privacy/gdpr" rel="noopener">Google consent and GDPR guidance</a></p>
+        <div class="notice"><strong>Current status:</strong> The current build does not display advertisements, include the Google Mobile Ads SDK, request advertising identifiers or perform advertising processing. It therefore does not present an advertising consent form or advertising privacy-options screen.</div>
+        <p>This description of the current build is not a claim of complete legal compliance. If a future version enables advertising, the publisher should first verify applicable regional consent requirements, implement an appropriate consent-management flow, configure age-appropriate protections and provide a way to revisit privacy choices where required.</p>
+        <p>Any future advertising configuration should be documented in a revised policy before release.</p>
       </section>
 
       <section id="backup">
@@ -259,13 +258,13 @@
         <h3>Premium information</h3>
         <p>The app’s signed Premium cache is bounded by its entitlement validity rules and can be invalidated when it expires or fails validation. Clearing app storage removes the local cache, but it does not cancel a Google Play subscription or erase Google Play’s transaction record. Manage subscriptions and payment transactions through Google Play.</p>
         <h3>Provider and service records</h3>
-        <p>Verification-service request records and Google Play or Google Mobile Ads records are retained according to the relevant service configuration and provider policies. We do not promise that all provider records have the same retention period.</p>
-        <p>For a privacy question or deletion request concerning information controlled by the publisher, contact <a href="mailto:alshamadahmad0@gmail.com">alshamadahmad0@gmail.com</a>. We may need to direct requests about Google Play or Google advertising data to Google’s own account and privacy controls.</p>
+        <p>Verification-service request records and Google Play records are retained according to the relevant service configuration and provider policies. Earlier versions or future versions may involve additional third-party records, but this policy does not claim that any historical third-party data has been deleted. We do not promise that all provider records have the same retention period.</p>
+        <p>For a privacy question or deletion request concerning information controlled by the publisher, contact <a href="mailto:alshamadahmad0@gmail.com">alshamadahmad0@gmail.com</a>. We may need to direct requests about Google Play or any future third-party service to that provider’s own account and privacy controls.</p>
       </section>
 
       <section id="children">
         <h2>11. Children’s privacy and age-related protections</h2>
-        <p>Empire Rise does not request a login and does not currently include an age gate or an explicit child-directed advertising configuration. This policy does not declare a target audience or make a determination about whether the app is directed to children.</p>
+        <p>Empire Rise does not request a login and does not currently include an age gate. The current build does not display advertisements or include an advertising SDK, but this does not by itself determine whether the app is directed to children. This policy does not declare a target audience.</p>
         <p>Do not provide a child’s personal information through a player name or support message unless a parent or guardian has considered whether that is appropriate. If you believe a child has provided personal information to us, contact us so we can review the request.</p>
         <p>The publisher must verify the Google Play target-audience declaration and applicable advertising treatment before publication. Where required, age-related ad controls and content-rating restrictions must be configured with Google’s current guidance.</p>
       </section>
@@ -279,7 +278,7 @@
       <section id="rights">
         <h2>13. Applicable privacy rights</h2>
         <p>Depending on where you live, you may have rights such as access, correction, deletion, restriction, objection, portability or withdrawal of consent. The availability and scope of these rights depend on applicable law and the organization controlling the relevant data.</p>
-        <p>To request help with publisher-controlled information, contact <a href="mailto:alshamadahmad0@gmail.com">alshamadahmad0@gmail.com</a>. We may ask for enough information to understand and authenticate a request, while avoiding unnecessary collection. Requests involving Google Play, Google Mobile Ads or Android backup may need to be made through Google’s privacy and account tools.</p>
+        <p>To request help with publisher-controlled information, contact <a href="mailto:alshamadahmad0@gmail.com">alshamadahmad0@gmail.com</a>. We may ask for enough information to understand and authenticate a request, while avoiding unnecessary collection. Requests involving Google Play or Android backup may need to be made through Google’s privacy and account tools.</p>
         <p>Official resources include <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a> and <a href="https://myaccount.google.com/" rel="noopener">Google Account controls</a>.</p>
       </section>
 
